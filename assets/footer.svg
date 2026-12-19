@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 84" width="1200" height="84" role="img" aria-label="Build Secure by Design · Automate Everything · Observe in Production">
+  <defs>
+    <linearGradient id="fbg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#090E1A" />
+      <stop offset="50%" stop-color="#0F172A" />
+      <stop offset="100%" stop-color="#090E1A" />
+    </linearGradient>
+    <linearGradient id="fline" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0" />
+      <stop offset="25%" stop-color="#38BDF8" stop-opacity="0.9" />
+      <stop offset="50%" stop-color="#10B981" stop-opacity="0.95" />
+      <stop offset="75%" stop-color="#818CF8" stop-opacity="0.9" />
+      <stop offset="100%" stop-color="#818CF8" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <rect x="0.75" y="0.75" width="1198.5" height="82.5" rx="14" fill="url(#fbg)" stroke="#1E293B" stroke-width="1.5" />
+  <rect x="80" y="1" width="1040" height="2.5" rx="1.25" fill="url(#fline)" />
+  <text x="600" y="48" text-anchor="middle" font-family="'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13.5" font-weight="600" fill="#CBD5E1" letter-spacing="1.6">
+    BUILD SECURE BY DESIGN  <tspan fill="#38BDF8">·</tspan>  AUTOMATE EVERYTHING  <tspan fill="#10B981">·</tspan>  OBSERVE IN PRODUCTION
+  </text>
+</svg>
