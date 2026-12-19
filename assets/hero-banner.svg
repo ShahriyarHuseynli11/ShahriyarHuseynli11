@@ -1,9 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 290" width="1200" height="290" role="img" aria-label="Shahriyar Huseynli — Application Security Specialist, DevSecOps &amp; Full-Stack Engineer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="Shahriyar Huseynli — Application Security Specialist, DevSecOps &amp; Full-Stack Engineer">
   <defs>
     <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#090E1A" />
-      <stop offset="55%" stop-color="#0F172A" />
-      <stop offset="100%" stop-color="#0B1324" />
+      <stop offset="0%" stop-color="#070B14" />
+      <stop offset="50%" stop-color="#0F172A" />
+      <stop offset="100%" stop-color="#0A1224" />
     </linearGradient>
 
     <linearGradient id="accentLine" x1="0%" y1="0%" x2="100%" y2="0%">
@@ -12,125 +12,267 @@
       <stop offset="100%" stop-color="#818CF8" />
     </linearGradient>
 
-    <radialGradient id="glowCyan" cx="18%" cy="22%" r="48%">
-      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.16" />
+    <linearGradient id="shimmerBeam" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0" />
+      <stop offset="35%" stop-color="#38BDF8" stop-opacity="0.95" />
+      <stop offset="55%" stop-color="#10B981" stop-opacity="1" />
+      <stop offset="75%" stop-color="#818CF8" stop-opacity="0.95" />
+      <stop offset="100%" stop-color="#818CF8" stop-opacity="0" />
+    </linearGradient>
+
+    <linearGradient id="nameGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F8FAFC" />
+      <stop offset="68%" stop-color="#E2E8F0" />
+      <stop offset="100%" stop-color="#BAE6FD" />
+    </linearGradient>
+
+    <radialGradient id="glowCyan" cx="16%" cy="22%" r="48%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.2" />
       <stop offset="100%" stop-color="#38BDF8" stop-opacity="0" />
     </radialGradient>
 
-    <radialGradient id="glowEmerald" cx="84%" cy="76%" r="44%">
-      <stop offset="0%" stop-color="#10B981" stop-opacity="0.16" />
+    <radialGradient id="glowEmerald" cx="82%" cy="74%" r="46%">
+      <stop offset="0%" stop-color="#10B981" stop-opacity="0.2" />
       <stop offset="100%" stop-color="#10B981" stop-opacity="0" />
     </radialGradient>
 
+    <radialGradient id="glowIndigo" cx="55%" cy="12%" r="36%">
+      <stop offset="0%" stop-color="#818CF8" stop-opacity="0.12" />
+      <stop offset="100%" stop-color="#818CF8" stop-opacity="0" />
+    </radialGradient>
+
     <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
-      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="#1E293B" stroke-width="0.7" stroke-opacity="0.55" />
+      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="#1E293B" stroke-width="0.7" stroke-opacity="0.52" />
     </pattern>
 
     <clipPath id="cardClip">
-      <rect x="0" y="0" width="1200" height="290" rx="18" />
+      <rect x="0" y="0" width="1200" height="320" rx="18" />
+    </clipPath>
+
+    <clipPath id="beamClip">
+      <rect x="0" y="0" width="1200" height="4" />
     </clipPath>
   </defs>
 
   <style>
-    .title { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Inter, Helvetica, Arial, sans-serif; font-weight: 800; fill: #F8FAFC; }
+    .title { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Inter, Helvetica, Arial, sans-serif; font-weight: 800; }
     .subtitle { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Inter, Helvetica, Arial, sans-serif; font-weight: 500; fill: #94A3B8; }
     .mono { font-family: 'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
-    .pill-text { font-family: 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 12.5px; font-weight: 600; }
+    .pill-text { font-family: 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 12px; font-weight: 600; }
+
     @keyframes pulseDot {
       0%, 100% { opacity: 1; }
-      50% { opacity: 0.35; }
+      50% { opacity: 0.3; }
+    }
+    @keyframes beamSlide {
+      0% { transform: translateX(-420px); }
+      100% { transform: translateX(1260px); }
+    }
+    @keyframes breathe {
+      0%, 100% { opacity: 0.72; }
+      50% { opacity: 1; }
     }
     @keyframes dashFlow {
       from { stroke-dashoffset: 24; }
       to { stroke-dashoffset: 0; }
     }
-    .pulse { animation: pulseDot 2.2s ease-in-out infinite; }
-    .flow { stroke-dasharray: 5 7; animation: dashFlow 2.6s linear infinite; }
+    @keyframes dashFlowRev {
+      from { stroke-dashoffset: 0; }
+      to { stroke-dashoffset: 24; }
+    }
+    @keyframes radarExpand {
+      0% { r: 24; opacity: 0.75; stroke-width: 1.8; }
+      100% { r: 66; opacity: 0; stroke-width: 0.4; }
+    }
+    @keyframes scanSweep {
+      0% { transform: translateY(0px); opacity: 0; }
+      12% { opacity: 0.55; }
+      88% { opacity: 0.55; }
+      100% { transform: translateY(188px); opacity: 0; }
+    }
+    @keyframes blinkCursor {
+      0%, 49% { opacity: 1; }
+      50%, 100% { opacity: 0; }
+    }
+    @keyframes cycle1 {
+      0%, 28% { opacity: 1; }
+      33%, 95% { opacity: 0; }
+      100% { opacity: 1; }
+    }
+    @keyframes cycle2 {
+      0%, 31% { opacity: 0; }
+      35%, 62% { opacity: 1; }
+      67%, 100% { opacity: 0; }
+    }
+    @keyframes cycle3 {
+      0%, 64% { opacity: 0; }
+      68%, 94% { opacity: 1; }
+      99%, 100% { opacity: 0; }
+    }
+    @keyframes nodeBreath1 {
+      0%, 100% { stroke-opacity: 0.45; }
+      25% { stroke-opacity: 1; }
+    }
+    @keyframes nodeBreath2 {
+      0%, 100% { stroke-opacity: 0.45; }
+      50% { stroke-opacity: 1; }
+    }
+    @keyframes nodeBreath3 {
+      0%, 100% { stroke-opacity: 0.45; }
+      75% { stroke-opacity: 1; }
+    }
+    @keyframes floatSlow {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-2.5px); }
+    }
+
+    .pulse { animation: pulseDot 2.1s ease-in-out infinite; }
+    .beam { animation: beamSlide 5.5s linear infinite; }
+    .ambient { animation: breathe 6.5s ease-in-out infinite; }
+    .flow { stroke-dasharray: 5 7; animation: dashFlow 2.2s linear infinite; }
+    .flow-rev { stroke-dasharray: 5 7; animation: dashFlowRev 2.6s linear infinite; }
+    .radar1 { animation: radarExpand 3.4s ease-out infinite; }
+    .radar2 { animation: radarExpand 3.4s ease-out 1.7s infinite; }
+    .scanline { animation: scanSweep 5.2s ease-in-out infinite; }
+    .cursor { animation: blinkCursor 1s step-end infinite; }
+    .role1 { animation: cycle1 9.6s ease-in-out infinite; }
+    .role2 { animation: cycle2 9.6s ease-in-out infinite; }
+    .role3 { animation: cycle3 9.6s ease-in-out infinite; }
+    .n1 { animation: nodeBreath1 4.8s ease-in-out infinite; }
+    .n2 { animation: nodeBreath2 4.8s ease-in-out infinite; }
+    .n3 { animation: nodeBreath3 4.8s ease-in-out infinite; }
+    .shield-float { animation: floatSlow 4s ease-in-out infinite; }
   </style>
 
   <g clip-path="url(#cardClip)">
-    <!-- Base dark card + grid + ambient glows -->
-    <rect x="0" y="0" width="1200" height="290" fill="url(#bgGrad)" />
-    <rect x="0" y="0" width="1200" height="290" fill="url(#grid)" />
-    <rect x="0" y="0" width="1200" height="290" fill="url(#glowCyan)" />
-    <rect x="0" y="0" width="1200" height="290" fill="url(#glowEmerald)" />
+    <!-- Base dark card + subtle grid + breathing ambient glows -->
+    <rect x="0" y="0" width="1200" height="320" fill="url(#bgGrad)" />
+    <rect x="0" y="0" width="1200" height="320" fill="url(#grid)" />
+    <g class="ambient">
+      <rect x="0" y="0" width="1200" height="320" fill="url(#glowCyan)" />
+      <rect x="0" y="0" width="1200" height="320" fill="url(#glowEmerald)" />
+      <rect x="0" y="0" width="1200" height="320" fill="url(#glowIndigo)" />
+    </g>
 
-    <!-- Top accent bar -->
-    <rect x="0" y="0" width="1200" height="3.5" fill="url(#accentLine)" />
+    <!-- Static top hairline + animated shimmering neon beam -->
+    <rect x="0" y="0" width="1200" height="3.5" fill="url(#accentLine)" opacity="0.35" />
+    <g clip-path="url(#beamClip)">
+      <rect x="0" y="0" width="380" height="4" fill="url(#shimmerBeam)" class="beam" />
+    </g>
 
-    <!-- Status badge -->
-    <g transform="translate(56, 44)">
-      <rect x="0" y="0" width="332" height="28" rx="14" fill="#0F172A" stroke="#1E293B" stroke-width="1.2" />
-      <circle cx="17" cy="14" r="4.5" fill="#10B981" class="pulse" />
-      <text x="31" y="18.5" class="mono" font-size="11.5" font-weight="600" fill="#A7F3D0" letter-spacing="0.8">BAKU, AZERBAIJAN · SECURITY &amp; DEVSECOPS</text>
+    <!-- Live Location & Role Pill -->
+    <g transform="translate(52, 38)">
+      <rect x="0" y="0" width="356" height="28" rx="14" fill="#0B1324" stroke="#1E293B" stroke-width="1.2" />
+      <circle cx="17" cy="14" r="7" fill="#10B981" fill-opacity="0.18" class="pulse" />
+      <circle cx="17" cy="14" r="4" fill="#10B981" class="pulse" />
+      <text x="32" y="18.5" class="mono" font-size="11.2" font-weight="600" fill="#A7F3D0" letter-spacing="0.85">BAKU, AZERBAIJAN · SECURITY &amp; DEVSECOPS</text>
     </g>
 
     <!-- Main Name -->
-    <text x="56" y="132" class="title" font-size="46" letter-spacing="-0.8">Shahriyar Huseynli</text>
+    <text x="52" y="124" class="title" font-size="48" letter-spacing="-0.9" fill="url(#nameGrad)">Shahriyar Huseynli</text>
 
-    <!-- Gradient divider -->
-    <rect x="56" y="148" width="180" height="3.5" rx="2" fill="url(#accentLine)" />
+    <!-- Gradient accent underline -->
+    <rect x="52" y="139" width="210" height="3.5" rx="1.75" fill="url(#accentLine)" />
 
-    <!-- Role Subtitle -->
-    <text x="56" y="184" class="subtitle" font-size="19.5">
+    <!-- Static core role subtitle -->
+    <text x="52" y="175" class="subtitle" font-size="18.5">
       Application Security Specialist  <tspan fill="#38BDF8">·</tspan>  DevSecOps  <tspan fill="#10B981">·</tspan>  Full-Stack Engineer
     </text>
 
+    <!-- Animated Cycling Terminal Role Bar (zero external dependency) -->
+    <g transform="translate(52, 195)">
+      <rect x="0" y="0" width="596" height="36" rx="9" fill="#080F1E" stroke="#1E293B" stroke-width="1.2" />
+      <text x="14" y="22.5" class="mono" font-size="12.5" font-weight="700" fill="#10B981">$</text>
+      <g class="role1">
+        <text x="30" y="22.5" class="mono" font-size="12.5" fill="#E2E8F0">secscan --sast semgrep,bandit --sca osv --triage-policy strict</text>
+        <rect x="492" y="11" width="7.5" height="15" rx="1" fill="#38BDF8" class="cursor" />
+      </g>
+      <g class="role2">
+        <text x="30" y="22.5" class="mono" font-size="12.5" fill="#E2E8F0">ansible-playbook k8s-cluster.yml &amp;&amp; trivy image --exit-code 1</text>
+        <rect x="486" y="11" width="7.5" height="15" rx="1" fill="#10B981" class="cursor" />
+      </g>
+      <g class="role3">
+        <text x="30" y="22.5" class="mono" font-size="12.5" fill="#E2E8F0">accessiq --enforce rbac,abac --mfa totp --jit-pam auto-revoke</text>
+        <rect x="486" y="11" width="7.5" height="15" rx="1" fill="#818CF8" class="cursor" />
+      </g>
+    </g>
+
     <!-- Focus Pills -->
-    <g transform="translate(56, 212)">
-      <rect x="0" y="0" width="152" height="32" rx="8" fill="#111C33" stroke="#38BDF8" stroke-opacity="0.4" stroke-width="1" />
-      <text x="76" y="20.5" text-anchor="middle" class="pill-text" fill="#BAE6FD">AppSec &amp; IAM</text>
+    <g transform="translate(52, 249)">
+      <rect x="0" y="0" width="166" height="32" rx="8" fill="#0F1D34" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="1" />
+      <circle cx="15" cy="16" r="3" fill="#38BDF8" />
+      <text x="90" y="20" text-anchor="middle" class="pill-text" fill="#BAE6FD">SAST, SCA &amp; IAM</text>
 
-      <rect x="166" y="0" width="194" height="32" rx="8" fill="#0D2220" stroke="#10B981" stroke-opacity="0.45" stroke-width="1" />
-      <text x="263" y="20.5" text-anchor="middle" class="pill-text" fill="#A7F3D0">Kubernetes &amp; CI/CD</text>
+      <rect x="178" y="0" width="198" height="32" rx="8" fill="#0B2220" stroke="#10B981" stroke-opacity="0.45" stroke-width="1" />
+      <circle cx="193" cy="16" r="3" fill="#10B981" />
+      <text x="284" y="20" text-anchor="middle" class="pill-text" fill="#A7F3D0">Kubernetes &amp; CI/CD</text>
 
-      <rect x="374" y="0" width="184" height="32" rx="8" fill="#191936" stroke="#818CF8" stroke-opacity="0.45" stroke-width="1" />
-      <text x="466" y="20.5" text-anchor="middle" class="pill-text" fill="#C7D2FE">Python &amp; Node.js</text>
+      <rect x="388" y="0" width="208" height="32" rx="8" fill="#171836" stroke="#818CF8" stroke-opacity="0.45" stroke-width="1" />
+      <circle cx="403" cy="16" r="3" fill="#818CF8" />
+      <text x="499" y="20" text-anchor="middle" class="pill-text" fill="#C7D2FE">Python · TS · Node.js</text>
     </g>
 
-    <!-- Right-side Bespoke Security + Cloud-Native Topology Card -->
-    <g transform="translate(760, 36)">
-      <!-- Terminal Window Frame -->
-      <rect x="0" y="0" width="388" height="218" rx="14" fill="#0B1221" stroke="#1E293B" stroke-width="1.4" />
-      <rect x="0" y="0" width="388" height="30" rx="14" fill="#111B2E" />
-      <rect x="0" y="16" width="388" height="14" fill="#111B2E" />
-      <line x1="0" y1="30" x2="388" y2="30" stroke="#1E293B" stroke-width="1" />
+    <!-- Right-side Animated Security Topology & Telemetry Console -->
+    <g transform="translate(718, 30)">
+      <!-- Console Window Frame -->
+      <rect x="0" y="0" width="434" height="260" rx="14" fill="#080F1E" stroke="#1E293B" stroke-width="1.4" />
+      <!-- Header Bar -->
+      <path d="M 14 0 H 420 A 14 14 0 0 1 434 14 V 31 H 0 V 14 A 14 14 0 0 1 14 0 Z" fill="#111C31" />
+      <line x1="0" y1="31" x2="434" y2="31" stroke="#1E293B" stroke-width="1" />
+      <circle cx="18" cy="15.5" r="4.5" fill="#EF4444" fill-opacity="0.88" />
+      <circle cx="34" cy="15.5" r="4.5" fill="#F59E0B" fill-opacity="0.88" />
+      <circle cx="50" cy="15.5" r="4.5" fill="#10B981" fill-opacity="0.88" />
+      <text x="224" y="19.5" text-anchor="middle" class="mono" font-size="11" fill="#64748B">shahriyar@devsecops — security-mesh</text>
 
-      <!-- Window dots -->
-      <circle cx="18" cy="15" r="4.5" fill="#EF4444" fill-opacity="0.85" />
-      <circle cx="34" cy="15" r="4.5" fill="#F59E0B" fill-opacity="0.85" />
-      <circle cx="50" cy="15" r="4.5" fill="#10B981" fill-opacity="0.85" />
-      <text x="194" y="19" text-anchor="middle" class="mono" font-size="11" fill="#64748B">shahriyar@devsecops — cluster-status</text>
+      <!-- Subtle animated scanner sweep line inside console -->
+      <rect x="12" y="34" width="410" height="2" fill="url(#shimmerBeam)" opacity="0.4" class="scanline" />
 
-      <!-- Animated Topology Connectors -->
-      <line x1="108" y1="92" x2="194" y2="128" stroke="#38BDF8" stroke-width="1.6" stroke-opacity="0.7" class="flow" />
-      <line x1="280" y1="92" x2="194" y2="128" stroke="#10B981" stroke-width="1.6" stroke-opacity="0.7" class="flow" />
-      <line x1="108" y1="92" x2="280" y2="92" stroke="#818CF8" stroke-width="1.2" stroke-opacity="0.5" class="flow" />
+      <!-- Radar Pulse Rings behind Central Shield Core -->
+      <circle cx="217" cy="133" r="24" fill="none" stroke="#10B981" class="radar1" />
+      <circle cx="217" cy="133" r="24" fill="none" stroke="#38BDF8" class="radar2" />
 
-      <!-- Node 1: AppSec -->
-      <rect x="36" y="68" width="104" height="44" rx="9" fill="#0F172A" stroke="#38BDF8" stroke-width="1.3" />
-      <text x="88" y="87" text-anchor="middle" class="mono" font-size="11.5" font-weight="700" fill="#38BDF8">APPSEC</text>
-      <text x="88" y="102" text-anchor="middle" class="mono" font-size="9.5" fill="#94A3B8">IAM · DNSSEC</text>
+      <!-- Animated Mesh Connectors -->
+      <line x1="118" y1="78" x2="217" y2="133" stroke="#38BDF8" stroke-width="1.5" stroke-opacity="0.72" class="flow" />
+      <line x1="316" y1="78" x2="217" y2="133" stroke="#10B981" stroke-width="1.5" stroke-opacity="0.72" class="flow" />
+      <line x1="118" y1="188" x2="217" y2="133" stroke="#818CF8" stroke-width="1.5" stroke-opacity="0.72" class="flow-rev" />
+      <line x1="316" y1="188" x2="217" y2="133" stroke="#F59E0B" stroke-width="1.5" stroke-opacity="0.65" class="flow-rev" />
 
-      <!-- Node 2: Cloud / K8s -->
-      <rect x="248" y="68" width="104" height="44" rx="9" fill="#0F172A" stroke="#10B981" stroke-width="1.3" />
-      <text x="300" y="87" text-anchor="middle" class="mono" font-size="11.5" font-weight="700" fill="#10B981">K8S + CI</text>
-      <text x="300" y="102" text-anchor="middle" class="mono" font-size="9.5" fill="#94A3B8">Trivy · HPA</text>
+      <!-- Node TL: SecScan -->
+      <rect x="22" y="54" width="124" height="46" rx="9" fill="#0D1628" stroke="#38BDF8" stroke-width="1.3" class="n1" />
+      <text x="84" y="73" text-anchor="middle" class="mono" font-size="11.2" font-weight="700" fill="#38BDF8">SECSCAN</text>
+      <text x="84" y="88" text-anchor="middle" class="mono" font-size="9.5" fill="#94A3B8">Semgrep · OSV</text>
 
-      <!-- Center Bottom Node: Shield Core -->
-      <rect x="132" y="128" width="124" height="48" rx="10" fill="#111C33" stroke="#818CF8" stroke-width="1.4" />
-      <!-- Shield icon -->
-      <path d="M 154 142 L 163 145.5 L 163 153 C 163 158.5 159 162.5 154 164.5 C 149 162.5 145 158.5 145 153 L 145 145.5 Z" fill="#10B981" fill-opacity="0.2" stroke="#10B981" stroke-width="1.4" />
-      <path d="M 150.5 153 L 153 155.5 L 157.8 150" fill="none" stroke="#34D399" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
-      <text x="174" y="150" class="mono" font-size="11" font-weight="700" fill="#E2E8F0">ZERO-TRUST</text>
-      <text x="174" y="164" class="mono" font-size="9.5" fill="#94A3B8">100% Uptime</text>
+      <!-- Node TR: K8s + CI -->
+      <rect x="288" y="54" width="124" height="46" rx="9" fill="#0D1628" stroke="#10B981" stroke-width="1.3" class="n2" />
+      <text x="350" y="73" text-anchor="middle" class="mono" font-size="11.2" font-weight="700" fill="#10B981">K8S + CI</text>
+      <text x="350" y="88" text-anchor="middle" class="mono" font-size="9.5" fill="#94A3B8">Trivy · HPA</text>
 
-      <!-- Bottom status readout -->
-      <text x="20" y="201" class="mono" font-size="10.5" fill="#10B981">✓</text>
-      <text x="34" y="201" class="mono" font-size="10.5" fill="#94A3B8">trivy: <tspan fill="#6EE7B7">0 CRITICAL</tspan>  |  grafana: <tspan fill="#38BDF8">LIVE</tspan>  |  pods: <tspan fill="#C7D2FE">READY</tspan></text>
+      <!-- Node BL: AccessIQ -->
+      <rect x="22" y="166" width="124" height="46" rx="9" fill="#0D1628" stroke="#818CF8" stroke-width="1.3" class="n3" />
+      <text x="84" y="185" text-anchor="middle" class="mono" font-size="11.2" font-weight="700" fill="#A5B4FC">ACCESSIQ</text>
+      <text x="84" y="200" text-anchor="middle" class="mono" font-size="9.5" fill="#94A3B8">RBAC · TOTP</text>
+
+      <!-- Node BR: Observe -->
+      <rect x="288" y="166" width="124" height="46" rx="9" fill="#0D1628" stroke="#F59E0B" stroke-width="1.3" class="n1" />
+      <text x="350" y="185" text-anchor="middle" class="mono" font-size="11.2" font-weight="700" fill="#FCD34D">OBSERVE</text>
+      <text x="350" y="200" text-anchor="middle" class="mono" font-size="9.5" fill="#94A3B8">Prom · Grafana</text>
+
+      <!-- Center Node: Zero-Trust Shield Core -->
+      <g class="shield-float">
+        <rect x="139" y="108" width="156" height="50" rx="11" fill="#111E36" stroke="url(#accentLine)" stroke-width="1.6" />
+        <path d="M 164 121 L 174 124.8 L 174 132.8 C 174 138.8 169.8 143 164 145.2 C 158.2 143 154 138.8 154 132.8 L 154 124.8 Z" fill="#10B981" fill-opacity="0.22" stroke="#10B981" stroke-width="1.4" />
+        <path d="M 160 133 L 163 136 L 168.2 129.8" fill="none" stroke="#34D399" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+        <text x="184" y="130" class="mono" font-size="11.2" font-weight="700" fill="#F8FAFC">ZERO-TRUST</text>
+        <text x="184" y="145" class="mono" font-size="9.5" fill="#94A3B8">Secure by Design</text>
+      </g>
+
+      <!-- Bottom Telemetry Readout Bar -->
+      <line x1="0" y1="228" x2="434" y2="228" stroke="#1E293B" stroke-width="1" />
+      <circle cx="20" cy="244" r="3.5" fill="#10B981" class="pulse" />
+      <text x="32" y="247.5" class="mono" font-size="10.3" fill="#94A3B8">trivy: <tspan fill="#6EE7B7">0 CRIT</tspan>  ·  sast: <tspan fill="#38BDF8">PASS</tspan>  ·  cluster: <tspan fill="#C7D2FE">3/3 READY</tspan></text>
     </g>
 
-    <!-- Outer border -->
-    <rect x="0.75" y="0.75" width="1198.5" height="288.5" rx="17.5" fill="none" stroke="#1E293B" stroke-width="1.5" />
+    <!-- Outer Border -->
+    <rect x="0.75" y="0.75" width="1198.5" height="318.5" rx="17.5" fill="none" stroke="#1E293B" stroke-width="1.5" />
   </g>
 </svg>

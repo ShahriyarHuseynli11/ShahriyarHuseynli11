@@ -17,7 +17,11 @@
   <img src="https://img.shields.io/badge/Baku%2C%20Azerbaijan-0F172A?style=for-the-badge&logo=googlemaps&logoColor=818CF8" alt="Baku, Azerbaijan" />
 </div>
 
----
+<br />
+
+<div align="center">
+  <img src="./assets/section-divider.svg" alt="" width="100%" />
+</div>
 
 ### Core Engineering Focus
 
@@ -38,7 +42,17 @@
   </tr>
 </table>
 
----
+<br />
+
+<div align="center">
+  <img src="./assets/devsecops-pipeline.svg" alt="DevSecOps Delivery Workflow — Design, Build, Verify, Deploy, Observe" width="100%" />
+</div>
+
+<br />
+
+<div align="center">
+  <img src="./assets/section-divider.svg" alt="" width="100%" />
+</div>
 
 ### Featured Projects
 
@@ -83,7 +97,11 @@
 
 <p><em>Additional repository: <a href="https://github.com/ShahriyarHuseynli11/Student_Management_System">Student_Management_System</a> — Node.js / Express 5 MVC starter scaffold with session auth, MySQL, and MongoDB structure.</em></p>
 
----
+<br />
+
+<div align="center">
+  <img src="./assets/section-divider.svg" alt="" width="100%" />
+</div>
 
 ### Tech Stack &amp; Engineering Toolkit
 
@@ -95,7 +113,11 @@
 | **Languages &amp; Frameworks** | ![Python](https://img.shields.io/badge/Python-0F172A?style=for-the-badge&logo=python&logoColor=38BDF8) ![FastAPI](https://img.shields.io/badge/FastAPI-0F172A?style=for-the-badge&logo=fastapi&logoColor=10B981) ![Flask](https://img.shields.io/badge/Flask-0F172A?style=for-the-badge&logo=flask&logoColor=E2E8F0) ![TypeScript](https://img.shields.io/badge/TypeScript-0F172A?style=for-the-badge&logo=typescript&logoColor=3178C6) ![React](https://img.shields.io/badge/React-0F172A?style=for-the-badge&logo=react&logoColor=38BDF8) ![Next.js](https://img.shields.io/badge/Next.js-0F172A?style=for-the-badge&logo=nextdotjs&logoColor=E2E8F0) ![Node.js](https://img.shields.io/badge/Node.js-0F172A?style=for-the-badge&logo=nodedotjs&logoColor=339933) ![Express](https://img.shields.io/badge/Express-0F172A?style=for-the-badge&logo=express&logoColor=E2E8F0) |
 | **Databases** | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0F172A?style=for-the-badge&logo=postgresql&logoColor=38BDF8) ![MongoDB](https://img.shields.io/badge/MongoDB-0F172A?style=for-the-badge&logo=mongodb&logoColor=10B981) ![MySQL](https://img.shields.io/badge/MySQL-0F172A?style=for-the-badge&logo=mysql&logoColor=60A5FA) ![Redis](https://img.shields.io/badge/Redis-0F172A?style=for-the-badge&logo=redis&logoColor=EF4444) ![SQLite](https://img.shields.io/badge/SQLite-0F172A?style=for-the-badge&logo=sqlite&logoColor=38BDF8) |
 
----
+<br />
+
+<div align="center">
+  <img src="./assets/section-divider.svg" alt="" width="100%" />
+</div>
 
 ### GitHub Analytics
 

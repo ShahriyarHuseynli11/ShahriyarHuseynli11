@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 18" width="1200" height="18" role="presentation">
+  <defs>
+    <linearGradient id="dline" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1E293B" stop-opacity="0" />
+      <stop offset="15%" stop-color="#1E293B" stop-opacity="0.9" />
+      <stop offset="50%" stop-color="#334155" stop-opacity="1" />
+      <stop offset="85%" stop-color="#1E293B" stop-opacity="0.9" />
+      <stop offset="100%" stop-color="#1E293B" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="dglow" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0" />
+      <stop offset="35%" stop-color="#38BDF8" stop-opacity="0.95" />
+      <stop offset="55%" stop-color="#10B981" stop-opacity="1" />
+      <stop offset="75%" stop-color="#818CF8" stop-opacity="0.95" />
+      <stop offset="100%" stop-color="#818CF8" stop-opacity="0" />
+    </linearGradient>
+    <clipPath id="dclip">
+      <rect x="0" y="0" width="1200" height="18" />
+    </clipPath>
+  </defs>
+  <style>
+    @keyframes glide {
+      0% { transform: translateX(-280px); }
+      100% { transform: translateX(1240px); }
+    }
+    .pulsebar { animation: glide 4.8s ease-in-out infinite; }
+  </style>
+  <g clip-path="url(#dclip)">
+    <rect x="0" y="8" width="1200" height="2" fill="url(#dline)" />
+    <rect x="0" y="7.5" width="260" height="3" rx="1.5" fill="url(#dglow)" class="pulsebar" />
+    <circle cx="600" cy="9" r="3" fill="#0F172A" stroke="#38BDF8" stroke-width="1.3" />
+  </g>
+</svg>

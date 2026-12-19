@@ -1,9 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 84" width="1200" height="84" role="img" aria-label="Build Secure by Design · Automate Everything · Observe in Production">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 108" width="1200" height="108" role="img" aria-label="Build Secure by Design · Automate Everything · Observe in Production">
   <defs>
-    <linearGradient id="fbg" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#090E1A" />
+    <linearGradient id="fbg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070B14" />
       <stop offset="50%" stop-color="#0F172A" />
-      <stop offset="100%" stop-color="#090E1A" />
+      <stop offset="100%" stop-color="#091121" />
     </linearGradient>
     <linearGradient id="fline" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#38BDF8" stop-opacity="0" />
@@ -12,10 +12,64 @@
       <stop offset="75%" stop-color="#818CF8" stop-opacity="0.9" />
       <stop offset="100%" stop-color="#818CF8" stop-opacity="0" />
     </linearGradient>
+    <linearGradient id="wave1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.22" />
+      <stop offset="50%" stop-color="#10B981" stop-opacity="0.28" />
+      <stop offset="100%" stop-color="#818CF8" stop-opacity="0.22" />
+    </linearGradient>
+    <linearGradient id="wave2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#818CF8" stop-opacity="0.14" />
+      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#10B981" stop-opacity="0.14" />
+    </linearGradient>
+    <clipPath id="fclip">
+      <rect x="0" y="0" width="1200" height="108" rx="14" />
+    </clipPath>
   </defs>
-  <rect x="0.75" y="0.75" width="1198.5" height="82.5" rx="14" fill="url(#fbg)" stroke="#1E293B" stroke-width="1.5" />
-  <rect x="80" y="1" width="1040" height="2.5" rx="1.25" fill="url(#fline)" />
-  <text x="600" y="48" text-anchor="middle" font-family="'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13.5" font-weight="600" fill="#CBD5E1" letter-spacing="1.6">
-    BUILD SECURE BY DESIGN  <tspan fill="#38BDF8">·</tspan>  AUTOMATE EVERYTHING  <tspan fill="#10B981">·</tspan>  OBSERVE IN PRODUCTION
-  </text>
+  <style>
+    .mono { font-family: 'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    @keyframes waveShift1 {
+      0% { transform: translateX(0px); }
+      100% { transform: translateX(-600px); }
+    }
+    @keyframes waveShift2 {
+      0% { transform: translateX(-600px); }
+      100% { transform: translateX(0px); }
+    }
+    @keyframes footerPulse {
+      0%, 100% { opacity: 0.45; }
+      50% { opacity: 1; }
+    }
+    .w1 { animation: waveShift1 9s linear infinite; }
+    .w2 { animation: waveShift2 13s linear infinite; }
+    .fpulse { animation: footerPulse 3.5s ease-in-out infinite; }
+  </style>
+
+  <g clip-path="url(#fclip)">
+    <rect x="0" y="0" width="1200" height="108" fill="url(#fbg)" />
+
+    <!-- Animated subtle layered horizon waves -->
+    <g class="w1">
+      <path d="M 0 86 Q 150 66 300 84 T 600 84 T 900 84 T 1200 84 T 1500 84 T 1800 84 L 1800 112 L 0 112 Z" fill="url(#wave1)" />
+    </g>
+    <g class="w2">
+      <path d="M 0 92 Q 150 76 300 90 T 600 90 T 900 90 T 1200 90 T 1500 90 T 1800 90 L 1800 112 L 0 112 Z" fill="url(#wave2)" />
+    </g>
+
+    <!-- Glowing top edge -->
+    <rect x="80" y="1" width="1040" height="2.5" rx="1.25" fill="url(#fline)" class="fpulse" />
+
+    <!-- Main Motto -->
+    <text x="600" y="46" text-anchor="middle" class="mono" font-size="13.5" font-weight="700" fill="#E2E8F0" letter-spacing="1.7">
+      BUILD SECURE BY DESIGN  <tspan fill="#38BDF8">·</tspan>  AUTOMATE EVERYTHING  <tspan fill="#10B981">·</tspan>  OBSERVE IN PRODUCTION
+    </text>
+
+    <!-- Secondary tagline -->
+    <text x="600" y="72" text-anchor="middle" class="mono" font-size="10.8" fill="#94A3B8" letter-spacing="1.1">
+      OPEN TO APPLICATION SECURITY, DEVSECOPS &amp; SECURITY ENGINEERING COLLABORATIONS
+    </text>
+
+    <!-- Outer border -->
+    <rect x="0.75" y="0.75" width="1198.5" height="106.5" rx="13.5" fill="none" stroke="#1E293B" stroke-width="1.5" />
+  </g>
 </svg>
