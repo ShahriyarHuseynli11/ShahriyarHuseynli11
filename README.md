@@ -6,12 +6,12 @@
 
 <div align="center">
   <a href="https://www.linkedin.com/in/shahriyar-huseynli-431ba4292/">
-    <img src="https://img.shields.io/badge/LinkedIn-0F172A?style=for-the-badge&logo=linkedin&logoColor=38BDF8" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LinkedIn-0F172A?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iIzM4QkRGOCI+PHBhdGggZD0iTTE5IDNINWEyIDIgMCAwIDAtMiAydjE0YTIgMiAwIDAgMCAyIDJoMTRhMiAyIDAgMCAwIDItMlY1YTIgMiAwIDAgMC0yLTJ6TTkgMTdINlYxMGgzdjd6TTcuNSA4LjhBMS43NSAxLjc1IDAgMSAxIDkuMjUgN2ExLjc1IDEuNzUgMCAwIDEtMS43NSAxLjh6TTE4IDE3aC0zdi0zLjhjMC0xLS40LTEuNy0xLjMtMS43LS43IDAtMS4xLjUtMS4zIDEtLjEuMi0uMS41LS4xLjhWMTdoLTN2LTdoM3YxYy40LS42IDEuMS0xLjIgMi40LTEuMiAxLjggMCAyLjggMS4xIDIuOCAzLjVWMXd6Ii8+PC9zdmc%2B" alt="LinkedIn" />
   </a>
   <a href="https://gitlab.com/Shahriyar11">
     <img src="https://img.shields.io/badge/GitLab-0F172A?style=for-the-badge&logo=gitlab&logoColor=FC6D26" alt="GitLab" />
   </a>
-  <a href="mailto:shahriyarhuseynli1415@gmail.com">
+  <a href="mailto:shahriyarhuseynli18@gmail.com">
     <img src="https://img.shields.io/badge/Email-0F172A?style=for-the-badge&logo=gmail&logoColor=10B981" alt="Email" />
   </a>
   <img src="https://img.shields.io/badge/Baku%2C%20Azerbaijan-0F172A?style=for-the-badge&logo=googlemaps&logoColor=818CF8" alt="Baku, Azerbaijan" />
@@ -46,8 +46,8 @@
   <tr>
     <td width="50%" valign="top">
       <h4><a href="https://github.com/ShahriyarHuseynli11/campus-portal-devops">campus-portal-devops</a></h4>
-      <p><strong>Production 3-Node Kubernetes Delivery Platform</strong> — End-to-end Student Campus Portal with Ansible zero-touch provisioning, GitLab CI/CD + Trivy security gates, strict node taints/NetworkPolicies, NFS-backed PostgreSQL, HPA autoscaling, and Prometheus/Grafana Unified Alerting.</p>
-      <code>Kubernetes</code> · <code>Ansible</code> · <code>GitLab CI</code> · <code>Trivy</code> · <code>Prometheus</code> · <code>Grafana</code> · <code>FastAPI</code>
+      <p><strong>Production 3-Node Kubernetes Delivery Platform</strong> — Student Campus Portal with Ansible zero-touch provisioning, GitLab CI/CD + Trivy CVE gates, node taints/NetworkPolicies, NFS PostgreSQL, HPA autoscaling, and Prometheus/Grafana Alerting.</p>
+      <code>Kubernetes</code> · <code>Ansible</code> · <code>GitLab CI</code> · <code>Trivy</code> · <code>Prometheus</code> · <code>Grafana</code>
     </td>
     <td width="50%" valign="top">
       <h4><a href="https://github.com/ShahriyarHuseynli11/IAM_Application">IAM_Application (AccessIQ)</a></h4>
@@ -91,15 +91,16 @@
 | **Cloud &amp; Infrastructure** | ![Kubernetes](https://img.shields.io/badge/Kubernetes-0F172A?style=for-the-badge&logo=kubernetes&logoColor=38BDF8) ![Docker](https://img.shields.io/badge/Docker-0F172A?style=for-the-badge&logo=docker&logoColor=2496ED) ![Ansible](https://img.shields.io/badge/Ansible-0F172A?style=for-the-badge&logo=ansible&logoColor=EE0000) ![Nginx](https://img.shields.io/badge/Nginx-0F172A?style=for-the-badge&logo=nginx&logoColor=10B981) ![Linux](https://img.shields.io/badge/Linux-0F172A?style=for-the-badge&logo=linux&logoColor=FACC15) |
 | **Observability** | ![Prometheus](https://img.shields.io/badge/Prometheus-0F172A?style=for-the-badge&logo=prometheus&logoColor=E6522C) ![Grafana](https://img.shields.io/badge/Grafana-0F172A?style=for-the-badge&logo=grafana&logoColor=F46800) |
 | **Languages &amp; Frameworks** | ![Python](https://img.shields.io/badge/Python-0F172A?style=for-the-badge&logo=python&logoColor=38BDF8) ![FastAPI](https://img.shields.io/badge/FastAPI-0F172A?style=for-the-badge&logo=fastapi&logoColor=10B981) ![Flask](https://img.shields.io/badge/Flask-0F172A?style=for-the-badge&logo=flask&logoColor=E2E8F0) ![TypeScript](https://img.shields.io/badge/TypeScript-0F172A?style=for-the-badge&logo=typescript&logoColor=3178C6) ![JavaScript](https://img.shields.io/badge/JavaScript-0F172A?style=for-the-badge&logo=javascript&logoColor=F7DF1E) ![Node.js](https://img.shields.io/badge/Node.js-0F172A?style=for-the-badge&logo=nodedotjs&logoColor=339933) ![Express](https://img.shields.io/badge/Express-0F172A?style=for-the-badge&logo=express&logoColor=E2E8F0) |
-| **Databases** | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0F172A?style=for-the-badge&logo=postgresql&logoColor=38BDF8) ![MongoDB](https://img.shields.io/badge/MongoDB-0F172A?style=for-the-badge&logo=mongodb&logoColor=10B981) ![MySQL](https://img.shields.io/badge/MySQL-0F172A?style=for-the-badge&logo=mysql&logoColor=4479A1) ![Redis](https://img.shields.io/badge/Redis-0F172A?style=for-the-badge&logo=redis&logoColor=EF4444) |
+| **Databases** | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0F172A?style=for-the-badge&logo=postgresql&logoColor=38BDF8) ![MongoDB](https://img.shields.io/badge/MongoDB-0F172A?style=for-the-badge&logo=mongodb&logoColor=10B981) ![MySQL](https://img.shields.io/badge/MySQL-0F172A?style=for-the-badge&logo=mysql&logoColor=60A5FA) ![Redis](https://img.shields.io/badge/Redis-0F172A?style=for-the-badge&logo=redis&logoColor=EF4444) |
 
 ---
 
 ### GitHub Analytics
 
 <div align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=ShahriyarHuseynli11&show_icons=true&hide_border=true&bg_color=0F172A&title_color=38BDF8&icon_color=10B981&text_color=CBD5E1&ring_color=38BDF8" alt="Shahriyar's GitHub Stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ShahriyarHuseynli11&layout=compact&hide_border=true&bg_color=0F172A&title_color=38BDF8&text_color=CBD5E1" alt="Top Languages" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=ShahriyarHuseynli11&show_icons=true&hide_border=true&bg_color=0F172A&title_color=38BDF8&icon_color=10B981&text_color=CBD5E1&ring_color=38BDF8" alt="Shahriyar's GitHub Stats" />
+  &nbsp;
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ShahriyarHuseynli11&layout=compact&hide_border=true&bg_color=0F172A&title_color=38BDF8&text_color=CBD5E1" alt="Top Languages" />
 </div>
 
 <div align="center">
